@@ -1,9 +1,9 @@
-TARGETS := sysmodule overlay
+TARGETS := sysmodule
 
 .PHONY: all clean $(TARGETS)
 
-overlay:
-	$(MAKE) -C $@
+# overlay:
+# 	$(MAKE) -C $@
 
 sysmodule:
 	$(MAKE) -C $@
